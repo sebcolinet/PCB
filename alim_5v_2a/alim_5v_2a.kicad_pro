@@ -1,0 +1,18 @@
+(kicad_pro (version 1)
+  (meta (filename "alim_5v_2a.kicad_pro") (version 1))
+  (project (name "alim_5v_2a") (ci_cd (enabled no)))
+  (board
+    (design_settings
+      (defaults
+        (pad_to_mask_clearance 0)
+        (track_width 0.5)
+        (via_diameter 1.0)
+        (via_drill 0.6)
+      )
+      (rule_severities (clearance ok) (track_width ok) (via_diameter ok))
+    )
+  )
+  (net_settings
+    (netclass "Default" "" (clearance 0.2) (track_width 0.5) (via_diameter 1.0) (via_drill 0.6))
+  )
+)

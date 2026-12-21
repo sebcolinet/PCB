@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Alim 5V/2A — Téléchargements</title>
+<style>
+  :root { --bg:#0f172a; --card:#1e293b; --txt:#e2e8f0; --acc:#38bdf8; --warn:#f87171; }
+  * { box-sizing:border-box; margin:0; padding:0; }
+  body { background:var(--bg); color:var(--txt); font-family:system-ui,Segoe UI,Roboto,sans-serif; padding:2rem; }
+  h1 { font-size:1.6rem; margin-bottom:.4rem; }
+  .warn { color:var(--warn); font-weight:600; margin-bottom:1.5rem; }
+  .grid { display:grid; grid-template-columns:repeat(auto-fill,minmax(260px,1fr)); gap:1rem; max-width:1100px; }
+  .card { background:var(--card); border:1px solid #334155; border-radius:12px; padding:1.1rem; display:flex; flex-direction:column; gap:.5rem; }
+  .card .ico { font-size:1.8rem; }
+  .card h2 { font-size:1rem; color:var(--acc); word-break:break-all; }
+  .card p { font-size:.85rem; color:#94a3b8; flex:1; }
+  .card a.dl { display:inline-block; text-align:center; background:var(--acc); color:#082f49; font-weight:700; text-decoration:none; padding:.6rem 1rem; border-radius:8px; }
+  .card a.dl:hover { filter:brightness(1.1); }
+  .meta { font-size:.75rem; color:#64748b; }
+</style>
+</head>
+<body>
+<h1>⚡ Alimentation 5V / 2A — 230V (projet KiCad)</h1>
+<p class="warn">⚠️ Ne jamais toucher le PCB sous tension. Circuit relié au secteur 230V.</p>
+<div class="grid">
+
+  <div class="card">
+    <div class="ico">📐</div>
+    <h2>alim_5v_2a.kicad_sch</h2>
+    <p>Schéma KiCad (7/8) : fusible, varistance, transfo 9V, pont de diodes, 7805.</p>
+    <a class="dl" href="https://raw.githubusercontent.com/sebcolinet/PCB/vibe/alim-5v-2a-60bc53/alim_5v_2a/alim_5v_2a.kicad_sch" download>Télécharger</a>
+    <span class="meta">Schéma · ~25 Ko</span>
+  </div>
+
+  <div class="card">
+    <div class="ico">🟢</div>
+    <h2>alim_5v_2a.kicad_pcb</h2>
+    <p>PCB 100 × 70 mm, routage F.Cu + B.Cu, creepage secteur ≥ 6 mm.</p>
+    <a class="dl" href="https://raw.githubusercontent.com/sebcolinet/PCB/vibe/alim-5v-2a-60bc53/alim_5v_2a/alim_5v_2a.kicad_pcb" download>Télécharger</a>
+    <span class="meta">PCB KiCad · ~19 Ko</span>
+  </div>
+
+  <div class="card">
+    <div class="ico">🖼️</div>
+    <h2>pcb_top.png</h2>
+    <p>Rendu image de la face dessus (F.Cu en cuivre, B.Cu en rouge foncé).</p>
+    <a class="dl" href="https://raw.githubusercontent.com/sebcolinet/PCB/vibe/alim-5v-2a-60bc53/alim_5v_2a/pcb_top.png" download>Télécharger</a>
+    <span class="meta">Image PNG · ~23 Ko</span>
+  </div>
+
+  <div class="card">
+    <div class="ico">📄</div>
+    <h2>README.md</h2>
+    <p>Principe, règles de sécurité, limites (radiateur 7805 obligatoire à 2A).</p>
+    <a class="dl" href="https://raw.githubusercontent.com/sebcolinet/PCB/vibe/alim-5v-2a-60bc53/alim_5v_2a/README.md" download>Télécharger</a>
+    <span class="meta">Documentation · ~2 Ko</span>
+  </div>
+
+  <div class="card">
+    <div class="ico">📋</div>
+    <h2>bom.csv</h2>
+    <p>Nomenclature complète (transfo 36VA, 4700µF/25V, GBU 4A, 7805…).</p>
+    <a class="dl" href="https://raw.githubusercontent.com/sebcolinet/PCB/vibe/alim-5v-2a-60bc53/alim_5v_2a/bom.csv" download>Télécharger</a>
+    <span class="meta">Nomenclature CSV · ~1 Ko</span>
+  </div>
+
+  <div class="card">
+    <div class="ico">📁</div>
+    <h2>alim_5v_2a.kicad_pro</h2>
+    <p>Fichier projet KiCad : à placer à côté du .kicad_sch et du .kicad_pcb pour ouvrir le projet.</p>
+    <a class="dl" href="https://raw.githubusercontent.com/sebcolinet/PCB/vibe/alim-5v-2a-60bc53/alim_5v_2a/alim_5v_2a.kicad_pro" download>Télécharger</a>
+    <span class="meta">Projet KiCad · ~1 Ko</span>
+  </div>
+
+</div>
+</body>
+</html>
